@@ -29,9 +29,20 @@
                 <table>
                     <caption>Расписание ближайших встреч клуба</caption>
                     <thead>
-                        <tbody>
+                        <tr>
+                            <th>День недели</th>
+                            <th>Тема</th>
+                            <th>Аудитория</th>
+                        </tr>
+                            </thead>
+                            <tbody>
                             <tr>
                                 <td>Понедельник</td>
+                                <td>Основы семантической верстки</td>
+                                <td>Аудитория 204</td>
+                            </tr>
+                            <tr>    
+                                <td>Вторник</td>
                                 <td>Основы семантической верстки</td>
                                 <td>Аудитория 204</td>
                                 </tr>
@@ -43,7 +54,8 @@
                 <form action="club.html" method="get">
                     <div>
                         <label for="student-name">Ваше имя:</label>
-                        <input type="text" id="student-name" name="student_name" required>
+                        <input type="text" id="student-name" name="student_name" required
+                        pattern="[0-9]{20}" maxlength="20">
                     </div>
                     <div>
                         <label for="topic-select">Выберите направление:</label>
@@ -68,5 +80,9 @@
         <p>2026 Учебный клуб. Учебный проект</p>
     </footer>
     <a href="https://example.com" class="external-link"></a>
+    <footer class="page-footer">
+        <p>Автор: Павлов Кирилл. Учебная практика УП.09.</p>
+        </footer>
+        <a href="https://example.com" class="external-link"></a>
 </body>
 </html>

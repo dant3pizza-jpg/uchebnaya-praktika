@@ -111,12 +111,31 @@ footer {
     text-align: left;
 }
 
-h1,
-h2,
-h3 {
+h1,h2,h3 {
     font-family: "Inter", "Segoe UI", Arial, sans-serif;
 }
 
 p {
     text-align: left;
+}
+
+body {
+    margin: 0;
+}
+
+header,main,footer {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+main {
+    padding-block: 2rem;
+}
+
+section {
+    margin-block: 2rem;
+}
+
+h1,h2,h3,p,ul,ol,figure {
+    margin-top: 0;
 }
