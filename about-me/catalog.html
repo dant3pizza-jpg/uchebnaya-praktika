@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог учебных направлений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="hobby.html">Мои увлечения</a></li>
+                <li><a href="college.html">Мой колледж</a></li>
+                <li><a href="application.html">Заявка</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="club.html">Клуб</a></li>
+                <li><a href="styles-check.html">Проверка стилей</a></li>
+                <li><a href="flex-lab.html">Flexbox</a></li>
+                <li><a href="grid-lab.html">CSS Grid</a></li>
+                <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="top">
+        <h1>Каталог учебных направлений</h1>
+
+        <p class="lead">
+            Выберите направление, которое хотите изучать дальше.
+            Карточки автоматически перестраиваются в зависимости от ширины окна.
+        </p>
+        
+        <div class="catalog-grid">
+            <!-- Карточка 1 -->
+        <article class="product-card">
+            <span class="card-badge">Новинка</span>
+            <img src="img/html.jpg" alt="HTML-код на экране редактора">
+            <h2>HTML</h2>
+
+            <p>
+                Создание структуры и содержимого веб-страниц.
+            </p>
+            <ul>
+                <li>Семантические теги</li>
+                <li>Таблицы и формы</li>
+            </ul>
+
+            <a class="button.link" href="index.html">
+                Открыть пример
+            </a>
+           </article>
+
+           <!-- Карточка 2 -->
+           <article class="product-card">
+            <span class="card-badge">Выбор группы</span>
+            <img
+            src="img/css.jpg"
+            alt="Пример оформления страницы с помощью CSS"
+            >
+            <h2>CSS</h2>
+
+            <p>
+                Оформление страниц, настрока цветов, размеров
+                и расположения элементов.
+            </p>
+
+            <ul>
+                <li>Селекторы и каскад</li>
+                <li>Flexbox и Grid</li>
+            </ul>
+
+            <a class="button-link" href="flex-lab.html">
+                Изучить Flexbox
+            </a>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="product-card">
+            <img
+            src="img/git.jpg"
+            alt="История изменений проекта в Git"
+            >
+            <h2>Git</h2>
+
+            <p>
+                Сохранение истории проекта и совместная работа над исходным кодом.
+            </p>
+
+            <ul>
+                <li>Коммиты и ветки</li>
+                <li>Работа с Github</li>
+            </ul>
+            
+            <a class="button-link" href="index.html">
+                Посмотреть проект
+            </a>
+            </article>
+
+            </div>
+            <p class="back-to-top">
+                <a href="#top">Наверх</a>
+            </p>
+            </main>
+            <footer class="page-footer">
+                <p>
+                    Автор: Павлов Кирилл. Учебная практика УП.09.
+                </p>
+                </footer>
+</body>
+</html>
