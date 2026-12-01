@@ -146,3 +146,68 @@ while (k <= n) {
     k = k + 1;
 }
 console.log(`Сумма чисел от 1 до ${n}: ${sum}`);
+
+// ===== Пара 24: функции и массивы =====.
+// Задача 9
+function greet(name) {
+    return `Привет, ${name}!`;
+}
+
+console.log(greet('Анна'));
+
+console.log(greet('Пётр'));
+
+function isEven(number) {
+    return number % 2 === 0;
+}
+
+console.log(isEven(10));
+
+console.log(isEven(7));
+
+function test() { 
+    const inside = 'внутри'; 
+    console.log(inside); 
+    } 
+    test(); 
+    // console.log(inside); 
+//  Задача 10
+    const square = (x) => x * x;
+    const celsiusToFahrenheit = (c) => c * 9 / 5 + 32;
+    const addNumbers = (a, b) => a + b;
+
+    console.log(square(7));
+    console.log(celsiusToFahrenheit(20));
+    console.log(addNumbers(2,3));
+// Задача 11
+    const subjects = ['Математика','Информатика', 'Физика'];
+    console.log(subjects.length);
+    console.log(subjects[0]);
+    console.log(subjects[subjects.length - 1]);
+
+    subjects.push('История');
+    console.log(subjects);
+    const removed = subjects.pop();
+    console.log('Удалили:', removed);
+// Задача 12. map и filter
+    const numbers = [3, 8, 12, 5, 20, 1];
+    const doubled = numbers.map((x) => x * 2);
+    const big = numbers.filter((x) => x > 5);
+    console.log(doubled);
+    console.log(big);
+    console.log(numbers);
+
+    // Самостоятельная часть пары 24.
+    function analyzeGrades(list) {
+        console.log ("Количество оценок:", list.length);
+        console.log("Средний балл:", getAverage(list).toFixed(2));
+
+        const twos = list.filter((grade) => grade == 2);
+        console.log("Количество двоек:", twos.length);
+    }
+
+    analyzeGrades([5, 4, 3, 2, 5, 4, 2]);
+    function getAverage(list) {
+        const sum = list.reduce((total, grade) => total + grade, 0);
+        return sum / list.length;
+    }
