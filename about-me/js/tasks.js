@@ -132,8 +132,9 @@ switch (dayNumber) {
 console.log(`День ${dayNumber}: ${dayName}`);
 
 const isWeekend = dayNumber === 6 || dayNumber === 7;
+const notWeekend = dayNumber >= 1 || dayNumber <= 5;
 console.log(`Выходной:`, isWeekend);
-
+console.log(`Будний:`, notWeekend);
 for (let i = 1; i <= 10; i++) {
     console.log(`7 x ${i} = ${7 * i}`);
 }
