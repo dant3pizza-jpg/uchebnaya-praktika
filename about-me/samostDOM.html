@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация о курсе</title>
+    <header>
+        <link rel="stylesheet" href="style.css">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="hobby.html">Мои увлечения</a></li>
+                <li><a href="college.html">Мой колледж</a></li>
+                <li><a href="application.html">Заявка</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="club.html">Клуб</a></li>
+                <li><a href="styles-check.html">Проверка стилей</a></li>
+                <li><a href="flex-lab.html">Flexbox</a></li>
+                <li><a href="grid-lab.html">CSS Grid</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="position-lab.html">позиционирование</a></li>
+                <li><a href="responsive-lab.html">Лаборатория адаптивности</a></li>
+                <li><a href="project.html">Проект</a></li>
+            </ul>
+        </nav>
+    </header>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6fa;
+            padding: 30px;
+        }
+
+        .course-card {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 24px;
+            border: 2px solid #4b9b62;
+            background: #ffffff;
+        }
+
+        .completed {
+            padding: 12px;
+            color: #176b2c;
+            background: #dff5e4;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+    </style>
+    <script src="js/samostDOM.js" defer></script>
+</head>
+<body>
+    <main class="course-card">
+        <h1 id="course-title"></h1>
+        <p>Информация о курсе</p>
+    <ul>
+        <li id="course-name">JavaScript</li>
+        <li id="course-student">Павлов Кирилл</li>
+        <li id="course-group">ИС-2К-25</li>
+        <li id="course-topics">Количество изученных тем JavaScript: 5</li>
+    </ul>
+    <p id="course-result">Пракическая работа завершена</p>
+    </main>
+</body>
+</html>

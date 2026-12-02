@@ -652,3 +652,5 @@ main {
       @media (min-width: 48rem) {
         .project-hero { grid-template-columns: 1.2fr 1fr; }
       }
+
+      
