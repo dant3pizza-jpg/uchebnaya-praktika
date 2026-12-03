@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка форм</title>
+    <script src="js/form.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="hobby.html">Мои увлечения</a></li>
+                <li><a href="college.html">Мой колледж</a></li>
+                <li><a href="application.html">Заявка</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="club.html">Клуб</a></li>
+                <li><a href="styles-check.html">Проверка стилей</a></li>
+                <li><a href="flex-lab.html">Flexbox</a></li>
+                <li><a href="grid-lab.html">CSS Grid</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="position-lab.html">позиционирование</a></li>
+                <li><a href="responsive-lab.html">Лаборатория адаптивности</a></li>
+                <li><a href="project.html">Проект</a></li>
+            </ul>
+        </nav>
+        <p>Учебный сайт студента ИС-2К-25</p>
+      </header>
+
+    <h1>Регистрация студента</h1>
+
+    <form id="registration-form" novalidate>
+
+        <label for="student-name">Имя</label>
+        <input type="text" id="student-name">
+
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email">
+
+        <label for="student-group">Группа</label>
+        <input type="text" id="group-name">
+
+        <label for="student-password">Пароль</label>
+        <input type="password" id="student-password">
+
+        <button type="submit">Проверить данные</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <h2>Настройки пользователя</h2>
+
+    <button id="save-name">Сохранить имя</button>
+    <button id="show-name">Показать имя</button>
+    <button id="delete-name">Удалить имя</button>
+
+    <button type="button" id="save-group">Сохранить группу</button>
+    <button type="button" id="show-group">Показать группу</button>
+    <button type="button" id="delete-group">Удалить группу</button>
+
+    <p id="saved-group-result"></p>
+
+    <p id="saved-result"></p>
+
+    <h2>Мои настройки</h2>
+<label for="fav-language">Любимый язык программирования</label>
+<input type="text" id="fav-language">
+<button type="button" id="save-language">Сохранить</button>
+<button type="button" id="load-language">Загрузить</button>
+<button type="button" id="clear-language">Очистить</button>
+<p id="language-result"></p>
+
+    <h2>Тема оформления</h2>
+
+    <button id="theme-btn">Переключить тему</button>
+
+    <p id="theme-result"></p>
+
+</body>
+
+</html>

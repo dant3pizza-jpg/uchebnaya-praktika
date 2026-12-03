@@ -652,3 +652,42 @@ main {
       @media (min-width: 48rem) {
         .project-hero { grid-template-columns: 1.2fr 1fr; }
       }
+
+      body.dark {
+        background-color: #1e2430;
+        color: #e8eaf0;
+    }
+    
+    body.dark header,
+    body.dark footer {
+        background-color: #151a24;
+        color: #c7cdd8;
+    }
+    
+    body.dark a {
+        color: #7fb3ff;
+    }
+    
+    body.dark button {
+        background-color: #2e3a4d;
+        color: #e8eaf0;
+        border-color: #46536b;
+    }
+    
+    body.dark button:hover {
+        background-color: #3c4b63;
+    }
+    
+    body.dark input {
+        background-color: #262d3b;
+        color: #e8eaf0;
+        border-color: #46536b;
+    }
+    
+    body.dark .error {
+        color: #ff8a8a;
+    }
+    
+    body.dark .success {
+        color: #7fe0a0;
+    }
