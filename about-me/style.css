@@ -653,6 +653,7 @@ main {
         .project-hero { grid-template-columns: 1.2fr 1fr; }
       }
 
+<<<<<<< HEAD
       body.dark {
         background-color: #1e2430;
         color: #e8eaf0;
@@ -750,3 +751,6 @@ main {
         color: red;
     }
     
+=======
+      
+>>>>>>> 3c265d5a910e11a5050cab96426000883b3c1857

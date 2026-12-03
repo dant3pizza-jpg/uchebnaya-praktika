@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория DOM</title>
+    <header>
+    <script src="js/dom.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hobby.html">Мои увлечения</a></li>
+            <li><a href="college.html">Мой колледж</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="styles-check.html">Проверка стилей</a></li>
+            <li><a href="flex-lab.html">Flexbox</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="position-lab.html">позиционирование</a></li>
+            <li><a href="responsive-lab.html">Лаборатория адаптивности</a></li>
+            <li><a href="project.html">Проект</a></li>
+            <li><a href="samostDOM.html">DOM</a></li>
+            <li><a href="events-lab.html">Лаборатория событий</a></li>
+            <li><a href="interactive.lab.html">Практика JavaScript</a></li>
+            <li><a href="dom-lab.html" aria-current="page">Первая работа с DOM</a></li>
+        </ul>
+    </nav>
+    </header>
+</head>
+
+<style>
+  #course-info-block {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f9f9f9;
+    margin-top: 20px;
+}
+
+.success {
+    color: green;
+    background-color: #e6ffe6;
+    padding: 10px;
+}
+
+.warning  {
+    color: darkred;
+    background-color: #ffe6e6;
+    padding: 10px
+}
+</style>
+
+<body>
+    <h1 id="main-title">Изучаем JavaSript DOM</h1>
+    <p id="message">Это исходный текст</p>
+    
+    <h2>Информация о студенте</h2>
+    <p id="student-name">Имя не указано</p>
+    <p id="student-group">Группа не указана</p>
+    <p id="student-age">Возраст не указан</p>
+    <p id="student-language">Язык не указан</p>
+
+    <h2>СВОЯ Карточка товара</h2>
+    <div id="product-card">
+        <h3 id="product-name">Ноутбук</h3>
+        <p id="product-price">Цена: 50000 рублей</p>
+    </div>
+
+    <h2>Список предметов</h2>
+    <ul id="subjects">
+        <li>Математика</li>
+        <li>Информатика</li>
+        <li>Физика</li>
+        <li>Математика</li>
+    </ul>
+
+    <p id="status">Статус: ожидает проверки</p>
+</body>
+
+</html>
