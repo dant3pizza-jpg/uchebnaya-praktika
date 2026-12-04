@@ -190,3 +190,11 @@ loadCommentsBtn.addEventListener('click', async function () {
     }
 
 });
+
+
+const saveGroupBtn = document.querySelector('#save-group');
+
+saveGroupBtn.addEventListener('click', function () {
+    localStorage.setItem('student', JSON.stringify(restoredStudent));
+    jsonResult.textContent += ' — группа сохранена ✔';
+});
