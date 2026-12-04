@@ -62,7 +62,7 @@ echo "PHP работает!";
 <h2>Задача 1. Проверка числа</h2>
 
 <?php
-$number = -10;
+$number = 10;
 
 if ($number > 0) {
     echo "Число положительное";
@@ -84,7 +84,7 @@ if ($number % 2 == 0) {
 <h2>Задача 2. Оценка по баллам</h2>
 
 <?php
-$score = 85;
+$score = 90;
 
 if ($score < 0 || $score > 100) {
     echo "Ошибка: баллы от 0 до 100";
@@ -129,7 +129,7 @@ for ($i = 2; $i <= 20; $i += 2) {
 echo "<br><br>";
 
 $sum = 0;
-for ($i = 1; $i <= 10; $i++) {
+for ($i = 1; $i <= 11; $i++) {
     $sum = $sum + $i;
 }
 echo "Сумма: " . $sum;
@@ -196,7 +196,7 @@ echo "Сумма оценок: " . $sum;
 
 <?php
 $student = "Кирилл";
-$grades = array(5, 4, 3, 5, 4);
+$grades = array(3, 3, 3, 3, 3);
 
 echo "Студент: " . $student . "<br>";
 
