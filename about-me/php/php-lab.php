@@ -71,7 +71,7 @@
     $group = "ИС-2К-25";
     $age = 17;
     $city = "Чебоксары";
-    $course = 1;
+    $course = 2;
 
     echo "Имя: " . $name . "<br>";
     echo "Группа: " . $group . "<br>";
